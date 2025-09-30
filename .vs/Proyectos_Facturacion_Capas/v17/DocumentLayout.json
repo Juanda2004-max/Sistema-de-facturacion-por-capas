@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B834B32-DBC6-4ACB-8680-20172BB13C2D}|Capa_AccesoDatos\\Capa_AccesoDatos.csproj|c:\\users\\acer\\documents\\universidad\\cuarto semestre\\herramientas de programacion iii\\proyectos\\proyectos_sistema_facturacion\\capa_accesodatos\\cls_acceso_datos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B834B32-DBC6-4ACB-8680-20172BB13C2D}|Capa_AccesoDatos\\Capa_AccesoDatos.csproj|solutionrelative:capa_accesodatos\\cls_acceso_datos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|c:\\users\\acer\\documents\\universidad\\cuarto semestre\\herramientas de programacion iii\\proyectos\\proyectos_sistema_facturacion\\pantalla_sistema_facturacion\\frmempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|solutionrelative:pantalla_sistema_facturacion\\frmempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CD880E1-1D08-4BEE-B472-7E095F8603E9}|Capa_LogicaDeNegocios\\Capa_LogicaDeNegocios.csproj|c:\\users\\acer\\documents\\universidad\\cuarto semestre\\herramientas de programacion iii\\proyectos\\proyectos_sistema_facturacion\\capa_logicadenegocios\\cls_empleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CD880E1-1D08-4BEE-B472-7E095F8603E9}|Capa_LogicaDeNegocios\\Capa_LogicaDeNegocios.csproj|solutionrelative:capa_logicadenegocios\\cls_empleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|c:\\users\\acer\\documents\\universidad\\cuarto semestre\\herramientas de programacion iii\\proyectos\\proyectos_sistema_facturacion\\pantalla_sistema_facturacion\\frmempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|solutionrelative:pantalla_sistema_facturacion\\frmempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|c:\\users\\acer\\documents\\universidad\\cuarto semestre\\herramientas de programacion iii\\proyectos\\proyectos_sistema_facturacion\\pantalla_sistema_facturacion\\frmeditarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|solutionrelative:pantalla_sistema_facturacion\\frmeditarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|c:\\users\\acer\\documents\\universidad\\cuarto semestre\\herramientas de programacion iii\\proyectos\\proyectos_sistema_facturacion\\pantalla_sistema_facturacion\\frmadminempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|solutionrelative:pantalla_sistema_facturacion\\frmadminempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|c:\\users\\acer\\documents\\universidad\\cuarto semestre\\herramientas de programacion iii\\proyectos\\proyectos_sistema_facturacion\\pantalla_sistema_facturacion\\frmadminempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|solutionrelative:pantalla_sistema_facturacion\\frmadminempleados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|c:\\users\\acer\\documents\\universidad\\cuarto semestre\\herramientas de programacion iii\\proyectos\\proyectos_sistema_facturacion\\pantalla_sistema_facturacion\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|solutionrelative:pantalla_sistema_facturacion\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|c:\\users\\acer\\documents\\universidad\\cuarto semestre\\herramientas de programacion iii\\proyectos\\proyectos_sistema_facturacion\\pantalla_sistema_facturacion\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|solutionrelative:pantalla_sistema_facturacion\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|c:\\users\\acer\\documents\\universidad\\cuarto semestre\\herramientas de programacion iii\\proyectos\\proyectos_sistema_facturacion\\pantalla_sistema_facturacion\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|solutionrelative:pantalla_sistema_facturacion\\frmproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|c:\\users\\acer\\documents\\universidad\\cuarto semestre\\herramientas de programacion iii\\proyectos\\proyectos_sistema_facturacion\\pantalla_sistema_facturacion\\frmeditarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|solutionrelative:pantalla_sistema_facturacion\\frmeditarcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CD880E1-1D08-4BEE-B472-7E095F8603E9}|Capa_LogicaDeNegocios\\Capa_LogicaDeNegocios.csproj|c:\\users\\acer\\documents\\universidad\\cuarto semestre\\herramientas de programacion iii\\proyectos\\proyectos_sistema_facturacion\\capa_logicadenegocios\\validar_usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CD880E1-1D08-4BEE-B472-7E095F8603E9}|Capa_LogicaDeNegocios\\Capa_LogicaDeNegocios.csproj|solutionrelative:capa_logicadenegocios\\validar_usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|c:\\users\\acer\\documents\\universidad\\cuarto semestre\\herramientas de programacion iii\\proyectos\\proyectos_sistema_facturacion\\pantalla_sistema_facturacion\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|solutionrelative:pantalla_sistema_facturacion\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|c:\\users\\acer\\documents\\universidad\\cuarto semestre\\herramientas de programacion iii\\proyectos\\proyectos_sistema_facturacion\\pantalla_sistema_facturacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73AD0F56-EC30-4A41-945F-07066C2FDDC0}|Pantalla_Sistema_Facturacion\\Capa_Presentacion.csproj|solutionrelative:pantalla_sistema_facturacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Cls_Acceso_Datos.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Capa_AccesoDatos\\Cls_Acceso_Datos.cs",
+              "RelativeDocumentMoniker": "Capa_AccesoDatos\\Cls_Acceso_Datos.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Capa_AccesoDatos\\Cls_Acceso_Datos.cs",
+              "RelativeToolTip": "Capa_AccesoDatos\\Cls_Acceso_Datos.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAwwG0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-11T22:42:17.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrmEmpleados.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmEmpleados.cs",
+              "RelativeDocumentMoniker": "Pantalla_Sistema_Facturacion\\FrmEmpleados.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmEmpleados.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Pantalla_Sistema_Facturacion\\FrmEmpleados.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T22:55:13.924Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Cls_Empleados.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Capa_LogicaDeNegocios\\Cls_Empleados.cs",
+              "RelativeDocumentMoniker": "Capa_LogicaDeNegocios\\Cls_Empleados.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Capa_LogicaDeNegocios\\Cls_Empleados.cs",
+              "RelativeToolTip": "Capa_LogicaDeNegocios\\Cls_Empleados.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAAIMAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T19:49:30.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmEmpleados.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmEmpleados.cs",
+              "RelativeDocumentMoniker": "Pantalla_Sistema_Facturacion\\FrmEmpleados.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmEmpleados.cs",
+              "RelativeToolTip": "Pantalla_Sistema_Facturacion\\FrmEmpleados.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAmwFcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T22:55:16.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmEditarCliente.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\frmEditarCliente.cs",
+              "RelativeDocumentMoniker": "Pantalla_Sistema_Facturacion\\frmEditarCliente.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\frmEditarCliente.cs",
+              "RelativeToolTip": "Pantalla_Sistema_Facturacion\\frmEditarCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T23:21:52.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmAdminEmpleados.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmAdminEmpleados.cs",
+              "RelativeDocumentMoniker": "Pantalla_Sistema_Facturacion\\FrmAdminEmpleados.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmAdminEmpleados.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Pantalla_Sistema_Facturacion\\FrmAdminEmpleados.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T22:57:36.036Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FrmAdminEmpleados.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmAdminEmpleados.cs",
+              "RelativeDocumentMoniker": "Pantalla_Sistema_Facturacion\\FrmAdminEmpleados.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmAdminEmpleados.cs",
+              "RelativeToolTip": "Pantalla_Sistema_Facturacion\\FrmAdminEmpleados.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAEwFIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T22:53:04.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Validar_usuario.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Capa_LogicaDeNegocios\\Validar_usuario.cs",
+              "RelativeDocumentMoniker": "Capa_LogicaDeNegocios\\Validar_usuario.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Capa_LogicaDeNegocios\\Validar_usuario.cs",
+              "RelativeToolTip": "Capa_LogicaDeNegocios\\Validar_usuario.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T23:19:13.224Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmEditarCliente.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\frmEditarCliente.cs",
+              "RelativeDocumentMoniker": "Pantalla_Sistema_Facturacion\\frmEditarCliente.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\frmEditarCliente.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Pantalla_Sistema_Facturacion\\frmEditarCliente.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T23:21:49.32Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "Pantalla_Sistema_Facturacion\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmPrincipal.cs",
+              "RelativeToolTip": "Pantalla_Sistema_Facturacion\\FrmPrincipal.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAkwD8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T23:08:03.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmProductos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmProductos.cs",
+              "RelativeDocumentMoniker": "Pantalla_Sistema_Facturacion\\FrmProductos.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmProductos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Pantalla_Sistema_Facturacion\\FrmProductos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T23:22:46.677Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmProductos.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmProductos.cs",
+              "RelativeDocumentMoniker": "Pantalla_Sistema_Facturacion\\FrmProductos.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmProductos.cs",
+              "RelativeToolTip": "Pantalla_Sistema_Facturacion\\FrmProductos.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T23:22:49.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "Pantalla_Sistema_Facturacion\\FrmPrincipal.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\FrmPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Pantalla_Sistema_Facturacion\\FrmPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T23:07:57.41Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\Program.cs",
+              "RelativeDocumentMoniker": "Pantalla_Sistema_Facturacion\\Program.cs",
+              "ToolTip": "C:\\Users\\ACER\\Documents\\UNIVERSIDAD\\CUARTO SEMESTRE\\Herramientas de programacion III\\Proyectos\\Proyectos_Sistema_Facturacion\\Pantalla_Sistema_Facturacion\\Program.cs",
+              "RelativeToolTip": "Pantalla_Sistema_Facturacion\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-14T22:31:37.938Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
